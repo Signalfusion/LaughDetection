@@ -9,7 +9,7 @@ phue==1.0
 plotly==2.5.1
 dash==0.21.0
 dash_core_components==0.22.1
-dash_html_components==0.10.0
+dash_html_components==2.0.0
 pyaudio==0.2.11
 resampy==0.2.0
 h5py==2.7.1
